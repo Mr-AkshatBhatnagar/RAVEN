@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+*.env
+
+# Output files
+enriched_output.csv
+*_updatedSheet.xlsm
+Final.pptx
+final.pptx
+
+# Exported images (generated at runtime)
+exported_images/
+chart_images/
+
+# Reports pulled from API
+Reports/*.csv
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
